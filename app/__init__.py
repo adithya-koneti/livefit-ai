@@ -1,0 +1,2 @@
+"""LiveFit AI application package."""
+

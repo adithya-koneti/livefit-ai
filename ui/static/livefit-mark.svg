@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <defs>
+    <linearGradient id="mark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d704b"/>
+      <stop offset="1" stop-color="#173a2b"/>
+    </linearGradient>
+    <linearGradient id="mark-pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6f8cd"/>
+      <stop offset="1" stop-color="#9bd273"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#mark-bg)"/>
+  <path d="M13 34c4-10 12-16 21-16 6 0 11 2 15 6" fill="none" stroke="#9bd273" stroke-linecap="round" stroke-width="2.5" opacity=".8"/>
+  <path d="M51 31c-4 10-12 16-21 16-6 0-11-2-15-6" fill="none" stroke="#d9efc8" stroke-linecap="round" stroke-width="2.5" opacity=".72"/>
+  <path d="M15 33h10l5-10 7 19 5-9h8" fill="none" stroke="url(#mark-pulse)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <circle cx="49" cy="19" r="3" fill="#e6f8cd"/>
+</svg>
